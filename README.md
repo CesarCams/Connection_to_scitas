@@ -4,6 +4,8 @@
 
 This repository contains training scripts and prediction files for the Twitter sentiment classifier listed on my CV. The task is to predict whether a tweet expresses positive or negative sentiment.
 
+For a first read, start with the [project overview](https://github.com/CesarCams/DigitalNomadie2#where-to-start). This repository collects the individual training runs and submission files from the same coursework.
+
 ## Two ways to use a pretrained language model
 
 - **Extract features.** [BERTweet embeddings](save_embed_BERTweet.py) turn tweets into vectors. The [MLP](mlp.py) and [logistic regression](logistic_regression.py) scripts illustrate classifier options.
